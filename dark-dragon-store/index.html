@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Dark Dragon Store: tecnología, accesorios y servicio técnico.">
+  <title>Dark Dragon Store | Tecnología y servicio técnico</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">D</span><span>DARK DRAGON <b>STORE</b><small>TECNOLOGÍA • SERVICIO TÉCNICO</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <a href="#tienda">Tienda</a><a href="#servicio">Servicio técnico</a><a href="#seguimiento">Seguimiento</a><a href="#contacto">Contacto</a>
+      <button class="cart-button" id="openCart">Carrito <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">POTENCIA • TECNOLOGÍA • CONFIANZA</p>
+        <h1>Tu tecnología.<br><span>En buenas manos.</span></h1>
+        <p class="hero-text">Encontrá productos, accesorios y soluciones técnicas en un solo lugar.</p>
+        <div class="hero-actions"><a class="btn primary" href="#tienda">Explorar tienda</a><a class="btn ghost" href="#servicio">Solicitar reparación</a></div>
+      </div>
+      <div class="hero-art" aria-label="Gráfico decorativo"><div class="dragon-orbit">D</div><span class="orbit o1"></span><span class="orbit o2"></span><span class="art-label">DARK / TECH</span></div>
+    </section>
+
+    <section class="section" id="tienda">
+      <div class="section-heading"><div><p class="eyebrow">CATÁLOGO</p><h2>Encontrá lo que necesitás</h2></div><span class="muted">Productos de tecnología y accesorios</span></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="Todos">Todos</button><button class="filter" data-category="Celulares">Celulares</button><button class="filter" data-category="Computación">Computación</button><button class="filter" data-category="Consolas">Consolas</button><button class="filter" data-category="Accesorios">Accesorios</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="service-band" id="servicio">
+      <div><p class="eyebrow">SERVICIO TÉCNICO</p><h2>Reparamos. Diagnosticamos.<br><span>Devolvemos la confianza.</span></h2><p class="muted">Atención para celulares, computadoras, consolas y controles. Contanos qué problema tiene tu equipo y coordinamos un diagnóstico.</p><a class="btn primary" id="serviceWhatsapp" href="#">Consultar por WhatsApp</a></div>
+      <div class="service-tags"><span>CELULARES</span><span>PC / NOTEBOOKS</span><span>CONSOLAS</span><span>CONTROLES</span><span>DIAGNÓSTICO</span></div>
+    </section>
+
+    <section class="section tracking" id="seguimiento">
+      <div class="section-heading"><div><p class="eyebrow">ESTADO DE TU EQUIPO</p><h2>Seguimiento de reparación</h2></div></div>
+      <div class="tracking-box"><div><h3>¿Ya dejaste tu equipo?</h3><p class="muted">Ingresá el código que te entregamos para consultar el estado de tu reparación.</p></div><form id="trackingForm"><input id="trackingCode" placeholder="Ej. DD-00125" aria-label="Código de reparación" required><button class="btn primary">Consultar</button></form><p id="trackingResult" class="tracking-result" aria-live="polite"></p></div>
+      <p class="fine-print">Vista demostrativa: el seguimiento real se conectará al panel administrativo cuando se configure la base de datos.</p>
+    </section>
+
+    <section class="contact section" id="contacto"><p class="eyebrow">HABLEMOS</p><h2>¿En qué podemos ayudarte?</h2><p class="muted">Escribinos para consultar productos, disponibilidad, presupuestos o reparaciones.</p><a class="btn primary" id="contactWhatsapp" href="#">Escribir por WhatsApp</a></section>
+  </main>
+
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">D</span><span>DARK DRAGON <b>STORE</b><small>TECNOLOGÍA • SERVICIO TÉCNICO</small></span></a><span>© <span id="year"></span> Dark Dragon Store. Todos los derechos reservados.</span><a href="admin.html">Administración</a></footer>
+
+  <div class="modal-backdrop" id="cartModal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><button class="close" id="closeCart" aria-label="Cerrar">×</button><p class="eyebrow">TU PEDIDO</p><h2 id="cartTitle">Carrito</h2><div id="cartItems"></div><div class="cart-total"><span>Total estimado</span><strong id="cartTotal">$0</strong></div><button class="btn primary full" id="checkout">Finalizar por WhatsApp</button><p class="fine-print">El pedido se confirma con el vendedor. Los pagos online se habilitarán en una etapa posterior.</p></section></div>
+  <script src="app.js"></script>
+</body>
+</html>
