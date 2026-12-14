@@ -6,7 +6,7 @@
 // CONFIGURACIÓN DE WHATSAPP
 // Reemplazar por tu número con código de país y área,
 // sin +, espacios ni guiones.
-const WHATSAPP_NUMBER = "5490000000000";
+const WHATSAPP_NUMBER = "5493624051538";
 
 // FORMATO DE PRECIOS
 const money = n =>
