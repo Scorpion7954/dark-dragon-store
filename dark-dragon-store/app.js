@@ -1,5 +1,5 @@
 // CONFIGURACIÓN: reemplazá el número por tu WhatsApp con código de país y área, sin + ni espacios.
-const WHATSAPP_NUMBER = "5490000000000";
+const WHATSAPP_NUMBER = "5493624051538";
 const money = n => new Intl.NumberFormat("es-AR",{style:"currency",currency:"ARS",maximumFractionDigits:0}).format(n);
 const defaultProducts = [
  {id:1,name:"Auriculares inalámbricos",category:"Accesorios",price:18500,icon:"🎧"},
