@@ -6,3 +6,7 @@
 .modal-backdrop[hidden] {
   display: none;
 }
+
+.modal-backdrop[hidden] {
+  display: none !important;
+}
